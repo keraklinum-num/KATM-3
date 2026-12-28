@@ -1,0 +1,42 @@
+name: KATM 3
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+
+      - name: Sanani aniqlash
+        run: echo "BUILD_DATE=$(TZ='Asia/Tashkent' date +'%Y-%m-%d')" >> $GITHUB_ENV
+
+      - name: Android papkasini tiklash
+        run: |
+          NAME=$(grep -m1 '^name:' pubspec.yaml | awk '{print $2}')
+          rm -rf android
+          flutter create --platforms=android --project-name "$NAME" --org uz.katm .
+
+      - run: flutter pub get
+
+      - run: flutter build apk --release
+
+      - name: APK nomini o'zgartirish
+        run: mv build/app/outputs/flutter-apk/app-release.apk build/app/outputs/flutter-apk/KATM3-${{ env.BUILD_DATE }}.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KATM3-${{ env.BUILD_DATE }}
+          path: build/app/outputs/flutter-apk/KATM3-${{ env.BUILD_DATE }}.apk
