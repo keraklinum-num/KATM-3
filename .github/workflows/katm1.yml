@@ -20,8 +20,8 @@ jobs:
         with:
           channel: stable
 
-      - name: Sanani aniqlash
-        run: echo "BUILD_DATE=$(TZ='Asia/Tashkent' date +'%Y-%m-%d')" >> $GITHUB_ENV
+      - name: Sana va vaqtni aniqlash
+        run: echo "BUILD_DATE=$(TZ='Asia/Tashkent' date +'%Y-%m-%d_%H-%M')" >> $GITHUB_ENV
 
       - name: Android papkasini tiklash
         run: |
