@@ -15,7 +15,7 @@ class MockData {
     overdueCount: 26,
     totalDebtBalance: 77383570.81,
     totalOverdueAmount: 0,
-    updatedAt: '29.11.2026, 09:30',
+    updatedAt: '31.12.2026, 09:30',
   );
 
   static const List<ScorePoint> scoreDynamics = [
@@ -211,7 +211,7 @@ class MockData {
       id: 'm1',
       title: 'Kredit tarixi (infoscore)',
       cardMask: '•••• 4821',
-      date: '29.11.2026, 14:12',
+      date: '31.12.2026, 14:12',
       amount: 17600,
       isIncome: false,
     ),
@@ -219,7 +219,7 @@ class MockData {
       id: 'm2',
       title: 'Uyali aloqa to‘lovi',
       cardMask: '•••• 4821',
-      date: '29.11.2026, 09:45',
+      date: '31.12.2026, 09:45',
       amount: 45000,
       isIncome: false,
     ),
@@ -227,7 +227,7 @@ class MockData {
       id: 'm3',
       title: 'Karta to‘ldirish (demo)',
       cardMask: '•••• 4821',
-      date: '29.11.2026, 18:05',
+      date: '31.12.2026, 18:05',
       amount: 1250000,
       isIncome: true,
     ),
@@ -235,7 +235,7 @@ class MockData {
       id: 'm4',
       title: 'Kommunal to‘lovlar (elektr)',
       cardMask: '•••• 9130',
-      date: '29.11.2026, 11:20',
+      date: '31.12.2026, 11:20',
       amount: 182000,
       isIncome: false,
     ),
@@ -243,7 +243,7 @@ class MockData {
       id: 'm5',
       title: 'Internet provayder',
       cardMask: '•••• 9130',
-      date: '29.11.2026, 20:10',
+      date: '31.12.2026, 20:10',
       amount: 119000,
       isIncome: false,
     ),
@@ -270,9 +270,9 @@ class MockData {
       color: AppColors.primary,
       category: ServiceCategory.history,
       details: [
-        '29.11.2026 — Info score hisoboti (720 ball)',
-        '29.11.2026 — Info score hisoboti (706 ball)',
-        '29.11.2026 — Info score hisoboti (675 ball)',
+        '31.12.2026 — Info score hisoboti (720 ball)',
+        '31.12.2026 — Info score hisoboti (706 ball)',
+        '31.12.2026 — Info score hisoboti (675 ball)',
       ],
     ),
     ServiceItem(
@@ -283,9 +283,9 @@ class MockData {
       color: Color(0xFF00897B),
       category: ServiceCategory.history,
       details: [
-        "29.11.2026 — Kredit tarixi: 17 600 so'm (Muvaffaqiyatli)",
-        "29.11.2026 — SMS-xabarnoma: 5 000 so'm (Muvaffaqiyatli)",
-        "29.11.2026 — Kredit tarixi: 17 600 so'm (Muvaffaqiyatli)",
+        "31.12.2026 — Kredit tarixi: 17 600 so'm (Muvaffaqiyatli)",
+        "31.12.2026 — SMS-xabarnoma: 5 000 so'm (Muvaffaqiyatli)",
+        "31.12.2026 — Kredit tarixi: 17 600 so'm (Muvaffaqiyatli)",
       ],
     ),
     ServiceItem(
@@ -296,9 +296,9 @@ class MockData {
       color: AppColors.scoreFair,
       category: ServiceCategory.history,
       details: [
-        '29.11.2026 — Hisobot tayyorlandi (+998 90 *** 45 67)',
-        '29.11.2026 — Oylik skoring yangilandi: +14 ball',
-        '29.11.2026 — Yangi kredit so‘rovi qayd etildi',
+        '31.12.2026 — Hisobot tayyorlandi (+998 90 *** 45 67)',
+        '31.12.2026 — Oylik skoring yangilandi: +14 ball',
+        '31.12.2026 — Yangi kredit so‘rovi qayd etildi',
       ],
     ),
     ServiceItem(
@@ -309,9 +309,9 @@ class MockData {
       color: Color(0xFF0288D1),
       category: ServiceCategory.history,
       details: [
-        '29.11.2026 — Freeze yoqildi (demo)',
-        '29.11.2026 — Freeze o‘chirildi (demo)',
-        '29.11.2026 — Freeze yoqildi (demo)',
+        '31.12.2026 — Freeze yoqildi (demo)',
+        '31.12.2026 — Freeze o‘chirildi (demo)',
+        '31.12.2026 — Freeze yoqildi (demo)',
       ],
     ),
     ServiceItem(
@@ -336,7 +336,7 @@ class MockData {
       category: ServiceCategory.history,
       details: [
         'Hozirgi holat: taqiq o‘rnatilmagan',
-        'So‘nggi tekshiruv: 29.11.2026 (demo)',
+        'So‘nggi tekshiruv: 31.12.2026 (demo)',
       ],
     ),
   ];
@@ -363,7 +363,7 @@ class MockData {
       color: Color(0xFF2E7D32),
       category: ServiceCategory.extra,
       details: [
-        'Zamin Kapital Bank — Faol (29.11.2026 gacha)',
+        'Zamin Kapital Bank — Faol (31.12.2026 gacha)',
         'Oqtepa Moliya — Muddati tugagan',
       ],
     ),
