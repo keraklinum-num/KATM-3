@@ -52,7 +52,6 @@ class AppStrings {
   // Asosiy ekran
   static const String homeGreeting = 'Salom, FIRDAVS!';
   static const String homeScoreTitle = 'Sizning kredit skoringingiz';
-  static const String homeScoreSubtitle = "29-noy, 2026 sanasiga";
   static const String homeGoToInfoScore = "Info score ko'rish";
   static const String homeOffersTitle = 'Siz uchun takliflar';
   static const String homeSeeAll = 'Barchasi';

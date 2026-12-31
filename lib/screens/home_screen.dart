@@ -62,17 +62,6 @@ class HomeScreen extends StatelessWidget {
                           ),
                         ),
                       ),
-                      const SizedBox(height: 8),
-                      Align(
-                        alignment: Alignment.centerLeft,
-                        child: Text(
-                          AppStrings.homeScoreSubtitle,
-                          style: TextStyle(
-                            color: Colors.white.withAlpha(230),
-                            fontSize: 14,
-                          ),
-                        ),
-                      ),
                       const SizedBox(height: 12),
                       ScoreGauge(
                         score: score,
